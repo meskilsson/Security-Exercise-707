@@ -1,0 +1,12 @@
+.security-note {
+    font-size: 0.85rem;
+    /* Gör texten lite mindre */
+    color: #166534;
+    /* Mild grön färg – signalerar trygghet */
+    margin-top: 0.5rem;
+    /* Lite luft ovanför */
+    display: flex;
+    /* Ikon + text på samma rad */
+    align-items: center;
+    gap: 0.4rem;
+}
